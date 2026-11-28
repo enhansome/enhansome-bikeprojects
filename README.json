@@ -102,7 +102,7 @@
                 "id": 200227768,
                 "language": "Ruby",
                 "license": null,
-                "last_commit": "2026-11-27T11:09:27Z",
+                "last_commit": "2026-11-28T20:53:20Z",
                 "open_issues": 4,
                 "owner": "weg-li",
                 "repo": "weg-li",
@@ -123,7 +123,7 @@
             "id": 200227768,
             "language": "Ruby",
             "license": null,
-            "last_commit": "2026-11-27T11:09:27Z",
+            "last_commit": "2026-11-28T20:53:20Z",
             "open_issues": 4,
             "owner": "weg-li",
             "repo": "weg-li",
@@ -212,7 +212,7 @@
             "language": "PHP",
             "license": "GPL-2.0",
             "last_commit": "2026-11-23T08:53:05Z",
-            "open_issues": 162,
+            "open_issues": 164,
             "owner": "wielebenwir",
             "repo": "commonsbooking",
             "stars": 58,
@@ -1182,7 +1182,7 @@
                         "open_issues": 20,
                         "owner": "pageauc",
                         "repo": "speed-camera",
-                        "stars": 1114,
+                        "stars": 1115,
                         "topics": [
                           "matplotlib-pyplot",
                           "motion-tracking",
@@ -1253,7 +1253,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:12:07.189Z",
+    "last_updated": "2026-11-28T21:09:27.255Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome projects around the bicycle 🚲",
