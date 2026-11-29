@@ -211,8 +211,8 @@
             "id": 253730181,
             "language": "PHP",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-23T08:53:05Z",
-            "open_issues": 164,
+            "last_commit": "2026-11-29T15:52:58Z",
+            "open_issues": 169,
             "owner": "wielebenwir",
             "repo": "commonsbooking",
             "stars": 58,
@@ -810,7 +810,7 @@
                 "id": 327574065,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-23T09:06:06Z",
+                "last_commit": "2026-11-29T20:01:43Z",
                 "open_issues": 36,
                 "owner": "KenEucker",
                 "repo": "biketag-vue",
@@ -1253,7 +1253,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:09:27.255Z",
+    "last_updated": "2026-11-29T21:24:20.096Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome projects around the bicycle 🚲",
