@@ -52,7 +52,7 @@
             "open_issues": 211,
             "owner": "streetmix",
             "repo": "streetmix",
-            "stars": 757,
+            "stars": 758,
             "topics": [
               "city-builder",
               "city-planning",
@@ -76,7 +76,7 @@
             "id": 778569,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T19:22:45Z",
+            "last_commit": "2026-11-30T23:10:23Z",
             "open_issues": 34,
             "owner": "eskerda",
             "repo": "pybikes",
@@ -211,8 +211,8 @@
             "id": 253730181,
             "language": "PHP",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-29T15:52:58Z",
-            "open_issues": 169,
+            "last_commit": "2026-12-01T00:54:37Z",
+            "open_issues": 166,
             "owner": "wielebenwir",
             "repo": "commonsbooking",
             "stars": 58,
@@ -782,7 +782,7 @@
                 "id": 16286441,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-25T17:13:26Z",
+                "last_commit": "2026-11-30T14:18:22Z",
                 "open_issues": 210,
                 "owner": "nrenner",
                 "repo": "brouter-web",
@@ -1253,7 +1253,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:24:20.096Z",
+    "last_updated": "2026-12-01T04:01:54.022Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome projects around the bicycle 🚲",
